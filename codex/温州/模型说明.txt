@@ -1,0 +1,32 @@
+温州城市肌理 · Wenzhou
+P2S 分层配色版 · 1:125,000
+
+以东经 120.675°、北纬 27.997° 为中心，按当地横轴墨卡托投影取 25 × 25 km，北向朝上。地形来自真实地表高程。为逐层配色，水面、低地街区和山脚过渡带按打印层高作了概括。暖白高度带在街区和部分坡面可见；高处街区会随山体呈灰色。预览为模型数字渲染。
+
+在 Bambu Studio 中以工程方式打开 3MF。内置拓竹 P2S、0.4 mm 标准流量喷嘴、0.16 mm Standard、首层 0.20 mm、Bambu PLA Basic 与纹理 PEI 热床配置，按层打印。发送前将工程材料 1 对应暖白 PLA、2 对应灰色 PLA、3 对应深蓝灰 PLA；这些编号是工程料号，可以在发送窗口映射到你实际的 AMS 槽位。
+
+盘 1　城市主体 200 × 200 mm，模型最高 7.83 mm。经 Bambu Studio 2.9.2 切片并核对 G-code，每个有模型挤出的层仅使用一种料。
+第 1–8 层：材料 3，深蓝灰（基底、水面）。
+第 9–12 层：材料 2，灰（低地）。
+第 13–15 层：材料 1，暖白（街区高度带）。
+第 16–48 层：材料 2，灰（高处地形）。
+盘内 AMS 换料 3 次。按此配置预计 6 小时 13 分、107.2 g PLA。
+
+盘 2　暖白背板 230 × 230 × 2 mm。正面底边仅刻 Wenzhou，与重庆原件的正面拼音共用水平中轴、字高及基线位置。板中心的 200.4 mm 方槽深 0.50 mm。平放打印，完成后将主体居中粘入浅槽。全盘材料 1，盘内换料 0 次。预计 2 小时 3 分、102.4 g PLA。
+
+上述时间和用量为切片估算。两盘属于独立打印任务，启动或换盘时的首次装料单独发生。尚未实机试打。
+
+数据与处理
+地表高程：Copernicus DEM GLO-30；重投影、采样及平滑。
+https://doi.org/10.5270/ESA-c5d3d65
+Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+建成区、水体：ESA WorldCover 2021 v200，10 m；建成区与永久水体分类经平滑和取舍。© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.
+https://doi.org/10.5281/zenodo.7254221
+https://creativecommons.org/licenses/by/4.0/
+
+道路、桥梁：© OpenStreetMap contributors，ODbL 1.0。取自 OpenFreeMap 的 OpenMapTiles 矢量瓦片（2026-11-22 版），按道路等级概括宽度。
+https://www.openstreetmap.org/copyright
+https://openfreemap.org/
+https://openmaptiles.org/

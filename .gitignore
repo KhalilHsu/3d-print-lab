@@ -1,0 +1,20 @@
+# macOS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Runtime logs and slicer CLI outputs
+log/
+*.log
+result.json
+
+# Third-party or local reference models (do not redistribute)
+ref/
+
+# Slicer / local temporary files
+*.gcode
+*.gcode.3mf
+*.tmp
+__pycache__/
+.venv/
